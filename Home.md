@@ -25,7 +25,10 @@ TODO
 ## Random Notes
 
 I should organize these better somewhere else.
-* I think what I'm looking for is [MY TAKE ON DOING 'CLEAN ARCHITECTURE' IN REACT (PART 1)](https://janithl.github.io/2019/10/react-clean-architecture-part-1/) and also https://github.com/eduardomoroni/react-clean-architecture has some ideas about folder structure.
+* I think what I'm looking for is:
+  * [MY TAKE ON DOING 'CLEAN ARCHITECTURE' IN REACT (PART 1)](https://janithl.github.io/2019/10/react-clean-architecture-part-1/)
+  * https://github.com/eduardomoroni/react-clean-architecture (has some ideas about folder structure)
+  * The above sort of assumes React as the core. But it needs to be a "sub project" of something bigger. [Node Clean Architecture -Deep Dive](https://roystack.home.blog/2019/10/22/node-clean-architecture-deep-dive/) has "the something" bigger.
 
 * [Hexagonal at Scale, with DDD and microservices! (Cyrille Martraire)](https://www.youtube.com/watch?v=xZOO_CksS-E)
   * Can split domain in many ways, and easy way is usually the wrong way. Split by Functional Area is not easy, but the right way.
