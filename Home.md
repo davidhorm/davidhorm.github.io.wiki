@@ -25,6 +25,7 @@ TODO
 ## Random Notes
 
 I should organize these better somewhere else.
+* I think what I'm looking for is [MY TAKE ON DOING 'CLEAN ARCHITECTURE' IN REACT (PART 1)](https://janithl.github.io/2019/10/react-clean-architecture-part-1/)
 
 * [Hexagonal at Scale, with DDD and microservices! (Cyrille Martraire)](https://www.youtube.com/watch?v=xZOO_CksS-E)
   * Can split domain in many ways, and easy way is usually the wrong way. Split by Functional Area is not easy, but the right way.
