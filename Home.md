@@ -21,3 +21,17 @@ TODO
 ## Motivation
 
 TODO
+
+## Random Notes
+
+I should organize these better somewhere else.
+
+* [Hexagonal at Scale, with DDD and microservices! (Cyrille Martraire)](https://www.youtube.com/watch?v=xZOO_CksS-E)
+  * Can split domain in many ways, and easy way is usually the wrong way. Split by Functional Area is not easy, but the right way.
+  * How do we know we got it right? We know afterwards! The Independence Test of Time. Sometimes can start with higher level domains, and split up later.
+  * [The Project Paradox](https://twitter.com/tofo/status/512666251055742977/photo/1)
+
+* Declarative vs Imperative Coding. 
+  * Does understanding the difference really matter?
+  * From [Professor Frisby's Mostly Adequate Guide to Functional Programming](https://mostly-adequate.gitbooks.io/mostly-adequate-guide/) - [Chapter 06: Example Application](https://mostly-adequate.gitbooks.io/mostly-adequate-guide/ch06.html)
+    > Think of SQL. There is no "first do this, then do that". There is one expression that specifies what we'd like from the database.
