@@ -39,3 +39,5 @@ I should organize these better somewhere else.
   * Does understanding the difference really matter?
   * From [Professor Frisby's Mostly Adequate Guide to Functional Programming](https://mostly-adequate.gitbooks.io/mostly-adequate-guide/) - [Chapter 06: Example Application](https://mostly-adequate.gitbooks.io/mostly-adequate-guide/ch06.html)
     > Think of SQL. There is no "first do this, then do that". There is one expression that specifies what we'd like from the database.
+
+* [Matt Stauffer - Patterns That Pay Off](https://www.youtube.com/watch?v=enTb2E4vEos) talks about codebase consistency. Motivation defining that.
