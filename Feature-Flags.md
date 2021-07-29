@@ -33,6 +33,9 @@ Be able to know about this at anytime
   - Lifespan? Hours, Days, Weeks?
   - Lifespan depends on how long the system takes to get meaningful results
   - Removing the flag is part of the dev life cycle.
+- Implementation
+  - Reduce the number of instances
+  - Move up to increase visibility...or move down to decrease visibility...
 
 ### Collaboration
 
@@ -66,4 +69,9 @@ Where the toggles are defined. From least to most flexible.
   - e.g. SQL Profiler should only be in dev env
   - e.g. Different printer/scanner firmware
 2. Startup (e.g. Microservices)
-3. Periodic/Activity (e.g. Buy It Now button gets data in the background first)
+  - Implementation: Dependency Injection. Have Interface, and startup script loads concrete class based on flags.
+
+3. Run-time 
+  - e.g. "Buy It Now" button gets data in the background first
+  - e.g. User-specific flag (maybe to allow buggy user to beta test)
+  - Implementation: Factory "Router" class that takes in flags, and concrete implementations of the interface. 
