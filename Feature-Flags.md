@@ -1,10 +1,14 @@
-[Intentional Deployment: Best Practices for Feature Flag Management](https://www.youtube.com/watch?v=AD8LSdy7b2s)
+Sources:
+- [Intentional Deployment: Best Practices for Feature Flag Management](https://www.youtube.com/watch?v=AD8LSdy7b2s)
+- [Feature Toggles: The Good, The Bad, and The Ugly with Andy Davies](https://www.youtube.com/watch?v=r7VI5x2XKXw)
 
-Story: Knight Capital Group held $365m at 9:30am, and lost $460m by 10:15am because a new feature was using an old/existing feature flag unbeknownist to the team.
+Story: Knight Capital Group held $365m at 9:30am, and lost $460m by 10:15am because a new feature was using an old/existing feature flag unbeknownst to the team.
 
 How this could've been prevented.
 
 ## For Every Flag
+
+- Name toggles well
 
 ### Visibility
 
@@ -26,6 +30,7 @@ Be able to know about this at anytime
 - Expiration - for every flag:
   - When does this flag need to be removed?
   - Who's responsible for taking it out?
+  - Lifespan? Hours, Days, Weeks?
   - Lifespan depends on how long the system takes to get meaningful results
   - Removing the flag is part of the dev life cycle.
 
@@ -53,3 +58,12 @@ Accountability
 - What percentage flags are rolled out to X%?
 - Which flags are expired/expiring in X days?
 - WIP Limit, i.e. maybe 2 WIP FFs allowed because they're big features.
+
+## Types of Flags
+
+Where the toggles are defined. From least to most flexible.
+1. Compile-time 
+  - e.g. SQL Profiler should only be in dev env
+  - e.g. Different printer/scanner firmware
+2. Startup (e.g. Microservices)
+3. Periodic/Activity (e.g. Buy It Now button gets data in the background first)
